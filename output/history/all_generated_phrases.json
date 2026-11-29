@@ -8441,7 +8441,28 @@
       "transliteration": "Neenga irundhaa naan enakke naan a iruppen.",
       "category": "Friendship",
       "generated_at": "2026-11-29T11:29:13.544563"
+    },
+    {
+      "english": "Please help me right away, I’m dizzy.",
+      "tamil": "தயவு செய்து உடனே உதவுங்கள், எனக்கு தலைசுற்றுகிறது.",
+      "transliteration": "Thayavu seythu udane uthavungal, enakku thalaisuttrukirathu.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T18:27:06.191125"
+    },
+    {
+      "english": "I think I fainted, please assist.",
+      "tamil": "நான் மயங்கி விட்டேன் போல, உதவி செய்யுங்கள்.",
+      "transliteration": "Naan mayangi vittaen pola, uthavi seyyungal.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T18:27:06.191141"
+    },
+    {
+      "english": "My arm is bleeding, please help.",
+      "tamil": "என் கை ரத்தம் ஒழுகுகிறது, தயவு செய்து உதவுங்கள்.",
+      "transliteration": "En kai ratham ozhugukirathu, thayavu seythu uthavungal.",
+      "category": "Emergency",
+      "generated_at": "2026-11-29T18:27:06.191142"
     }
   ],
-  "last_updated": "2026-11-29T11:29:13.544565"
+  "last_updated": "2026-11-29T18:27:06.191145"
 }
