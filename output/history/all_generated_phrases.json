@@ -8504,7 +8504,28 @@
       "transliteration": "Enakku purigirathu, naam sernthu kaathirukkalaam",
       "category": "Patience",
       "generated_at": "2026-11-30T12:55:16.065345"
+    },
+    {
+      "english": "Hello, please tell me your name.",
+      "tamil": "வணக்கம், உங்கள் பெயர் என்ன சொல்லுங்கள்.",
+      "transliteration": "Vanakkam, unga peyar enna sollungal.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:44.108482"
+    },
+    {
+      "english": "Hi, welcome to our home today.",
+      "tamil": "வணக்கம், இன்று எங்கள் வீட்டுக்கு வரவேற்கிறோம்.",
+      "transliteration": "Vanakkam, indru engal veettukku varaverkirom.",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:44.108495"
+    },
+    {
+      "english": "Good morning, how did you sleep?",
+      "tamil": "காலை வணக்கம், நன்றாக தூங்கினீங்களா?",
+      "transliteration": "Kaalai vanakkam, nandraaga thoongineengalaa?",
+      "category": "Greetings",
+      "generated_at": "2026-11-30T23:03:44.108497"
     }
   ],
-  "last_updated": "2026-11-30T12:55:16.065347"
+  "last_updated": "2026-11-30T23:03:44.108499"
 }
