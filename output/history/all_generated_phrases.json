@@ -8483,7 +8483,28 @@
       "transliteration": "Indru thaan thirumba varuvom.",
       "category": "Strength",
       "generated_at": "2026-11-30T03:07:56.125398"
+    },
+    {
+      "english": "Slow down, breathe, and continue.",
+      "tamil": "சற்று மெதுவாக இருங்கள், மூச்சு விடுங்கள், தொடருங்கள்.",
+      "transliteration": "Sattru methuvaaga irungal, moochu vidungal, thodarungal",
+      "category": "Patience",
+      "generated_at": "2026-11-30T12:55:16.065327"
+    },
+    {
+      "english": "Trust the process, stay patient.",
+      "tamil": "செயல்முறையில் நம்பிக்கை வையுங்கள், பொறுமையாக இருங்கள்.",
+      "transliteration": "Seyalmuraiyil nampikkai vaiyungal, porumaiyaaga irungal",
+      "category": "Patience",
+      "generated_at": "2026-11-30T12:55:16.065344"
+    },
+    {
+      "english": "I understand, we'll wait together.",
+      "tamil": "எனக்கு புரிகிறது, நாம் சேர்ந்து காத்திருக்கலாம்.",
+      "transliteration": "Enakku purigirathu, naam sernthu kaathirukkalaam",
+      "category": "Patience",
+      "generated_at": "2026-11-30T12:55:16.065345"
     }
   ],
-  "last_updated": "2026-11-30T03:07:56.125400"
+  "last_updated": "2026-11-30T12:55:16.065347"
 }
