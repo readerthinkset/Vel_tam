@@ -8525,7 +8525,28 @@
       "transliteration": "Kaalai vanakkam, nandraaga thoongineengalaa?",
       "category": "Greetings",
       "generated_at": "2026-11-30T23:03:44.108497"
+    },
+    {
+      "english": "I’m sorry, my mistake.",
+      "tamil": "மன்னிக்கவும், எனது தவறு.",
+      "transliteration": "Mannikkavum, enathu thavaru.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:22.903164"
+    },
+    {
+      "english": "Could you write it down for me?",
+      "tamil": "இதைக் குறித்துச் சொல்ல முடியுமா?",
+      "transliteration": "Idhaik kuriththu solla mudiyumaa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:22.903175"
+    },
+    {
+      "english": "Which way should I go?",
+      "tamil": "நான் எந்த வழி போகணும்?",
+      "transliteration": "Naan entha vazhi poganum?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-01T10:23:22.903177"
     }
   ],
-  "last_updated": "2026-11-30T23:03:44.108499"
+  "last_updated": "2026-12-01T10:23:22.903179"
 }
