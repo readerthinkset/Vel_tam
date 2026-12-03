@@ -8630,7 +8630,28 @@
       "transliteration": "Nalla todakkam, ippo indru mīṇdum muyarchi sei.",
       "category": "Success",
       "generated_at": "2026-12-03T01:35:45.570374"
+    },
+    {
+      "english": "I want to understand people better.",
+      "tamil": "நான் மக்களை இன்னும் நன்றாகப் புரிந்துகொள்ள விரும்புகிறேன்.",
+      "transliteration": "Naan makkalai innum nandraaga purindhukolla virumbugiren.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T12:14:10.008953"
+    },
+    {
+      "english": "I’ll speak clearly, even when nervous.",
+      "tamil": "நான் பதட்டமாக இருந்தாலும் தெளிவாகப் பேசுவேன்.",
+      "transliteration": "Naan padattamaaga irundhaalum thelivaaga pEsuvEn.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T12:14:10.008970"
+    },
+    {
+      "english": "Today, I’ll learn from real conversations.",
+      "tamil": "இன்று, உண்மையான உரையாடலிலிருந்து கற்றுக்கொள்வேன்.",
+      "transliteration": "Indru, unmaiyaana uraiyaadalilirundhu katrukkolven.",
+      "category": "Purpose",
+      "generated_at": "2026-12-03T12:14:10.008972"
     }
   ],
-  "last_updated": "2026-12-03T01:35:45.570376"
+  "last_updated": "2026-12-03T12:14:10.008974"
 }
