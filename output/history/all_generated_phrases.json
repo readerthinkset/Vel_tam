@@ -8714,7 +8714,28 @@
       "transliteration": "Thaadaiyai thalarthu, nirkkum muraiyai oyvu kodu.",
       "category": "Balance",
       "generated_at": "2026-12-04T18:38:31.480348"
+    },
+    {
+      "english": "I adore you, more each day.",
+      "tamil": "நான் உன்னை நேசிக்கிறேன், தினமும் இன்னும் அதிகம்.",
+      "transliteration": "Naan unnai nesikkiren, thinamum innum adhigam",
+      "category": "Love",
+      "generated_at": "2026-12-05T03:18:34.795683"
+    },
+    {
+      "english": "Your presence makes my days brighter.",
+      "tamil": "உன் அருகில், என் நாட்கள் ஒளிரும்.",
+      "transliteration": "Un arugil, en naatkal olirum",
+      "category": "Love",
+      "generated_at": "2026-12-05T03:18:34.795696"
+    },
+    {
+      "english": "I miss you, even in silence.",
+      "tamil": "நான் உன்னை மிஸ் செய்கிறேன், அமைதியிலும்.",
+      "transliteration": "Naan unnai miss seigiren, amaidhiyilum",
+      "category": "Love",
+      "generated_at": "2026-12-05T03:18:34.795697"
     }
   ],
-  "last_updated": "2026-12-04T18:38:31.480351"
+  "last_updated": "2026-12-05T03:18:34.795699"
 }
