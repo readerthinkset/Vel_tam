@@ -8756,7 +8756,28 @@
       "transliteration": "Naan padippadiyaaga amaidhikku thirumbugiren.",
       "category": "Inner Peace",
       "generated_at": "2026-12-05T11:29:54.466582"
+    },
+    {
+      "english": "How much for this pair?",
+      "tamil": "இந்த ஜோடிக்கு எவ்வளவு?",
+      "transliteration": "Indha jodikku evvalavu?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:35:00.178519"
+    },
+    {
+      "english": "Can I see the fabric up close?",
+      "tamil": "துணியை நெருக்கமாக பார்க்கலாமா?",
+      "transliteration": "Thuniyai nerukkamaga paarkkalam a?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:35:00.178538"
+    },
+    {
+      "english": "Do you have it in cotton?",
+      "tamil": "இதில் காடன் இருக்கா?",
+      "transliteration": "Idhil kaadan irukka?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:35:00.178540"
     }
   ],
-  "last_updated": "2026-12-05T11:29:54.466583"
+  "last_updated": "2026-12-05T18:35:00.178543"
 }
