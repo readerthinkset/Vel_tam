@@ -8777,7 +8777,28 @@
       "transliteration": "Idhil kaadan irukka?",
       "category": "Shopping",
       "generated_at": "2026-12-05T18:35:00.178540"
+    },
+    {
+      "english": "I have two bananas today.",
+      "tamil": "என்னிடம் இன்று இரண்டு வாழைப்பழங்கள் உள்ளன.",
+      "transliteration": "Ennidam indru irandu vaazhaipazhangal ullana.",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:57:07.084164"
+    },
+    {
+      "english": "Please bring three glasses, now.",
+      "tamil": "தயவு செய்து இப்போது மூன்று கண்ணாடிகள் கொண்டு வாருங்கள்.",
+      "transliteration": "Thayavu seythu ippozhuthu moontru kannaadigal kondu vaarungal.",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:57:07.084175"
+    },
+    {
+      "english": "Can I get four tickets, please?",
+      "tamil": "தயவு செய்து நான்கு டிக்கெட்கள் தர முடியுமா?",
+      "transliteration": "Thayavu seythu naangu dikkedgal thara mudiyumaa?",
+      "category": "Numbers",
+      "generated_at": "2026-12-06T02:57:07.084177"
     }
   ],
-  "last_updated": "2026-12-05T18:35:00.178543"
+  "last_updated": "2026-12-06T02:57:07.084179"
 }
