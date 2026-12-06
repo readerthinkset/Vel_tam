@@ -8819,7 +8819,28 @@
       "transliteration": "Nandri, adhu migavum udhaviyaadhu.",
       "category": "Kindness",
       "generated_at": "2026-12-06T11:22:44.906819"
+    },
+    {
+      "english": "Could we get a window seat, please?",
+      "tamil": "தயவுசெய்து ஜன்னல் அருகில் இருக்க முடியுமா?",
+      "transliteration": "Thayavuseythu jannal arugil irukkum mudiyumaa?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T18:27:34.159371"
+    },
+    {
+      "english": "Is there a lunch special today?",
+      "tamil": "இன்று மதிய சிறப்பு ஏதாவது உள்ளதா?",
+      "transliteration": "Indru mathiya sirappu edhavadhu ulladhaa?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T18:27:34.159383"
+    },
+    {
+      "english": "Do you have Jain food options?",
+      "tamil": "ஜெயின் உணவு தேர்வுகள் இருக்கிறதா?",
+      "transliteration": "Jain unavu therivugal irukkiratha?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-06T18:27:34.159385"
     }
   ],
-  "last_updated": "2026-12-06T11:22:44.906820"
+  "last_updated": "2026-12-06T18:27:34.159388"
 }
