@@ -8882,7 +8882,28 @@
       "transliteration": "Avarudaiya annan indru enakku katrukodukkiraar.",
       "category": "Family Terms",
       "generated_at": "2026-12-07T12:39:54.484360"
+    },
+    {
+      "english": "Where can I find my platform?",
+      "tamil": "என் பிளாட்பார்மை எங்கே பார்க்கலாம்?",
+      "transliteration": "En pLaatpaarmai enge paarkkalaam?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:30:45.709449"
+    },
+    {
+      "english": "Is the next bus going to downtown?",
+      "tamil": "அடுத்த பஸ் டவுன்டவுனுக்கு போகுமா?",
+      "transliteration": "Adutha pas davun davunukku pogumaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:30:45.709461"
+    },
+    {
+      "english": "Does this train stop at the mall?",
+      "tamil": "இந்த ரெயில் மாலுக்கு நிற்குமா?",
+      "transliteration": "Intha rail maalukku nirkumaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-07T23:30:45.709463"
     }
   ],
-  "last_updated": "2026-12-07T12:39:54.484363"
+  "last_updated": "2026-12-07T23:30:45.709465"
 }
