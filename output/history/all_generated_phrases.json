@@ -8903,7 +8903,28 @@
       "transliteration": "Intha rail maalukku nirkumaa?",
       "category": "Travel",
       "generated_at": "2026-12-07T23:30:45.709463"
+    },
+    {
+      "english": "Thank you for saying sorry, naprawdę.",
+      "tamil": "மன்னிப்பு கேட்டதுக்கு நன்றி.",
+      "transliteration": "Mannippu kettathukku nandri",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T07:25:34.197770"
+    },
+    {
+      "english": "I hear you, and I’m ready.",
+      "tamil": "நான் கேட்கிறேன், நான் தயார்.",
+      "transliteration": "Naan ketkiren, naan thayar",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T07:25:34.197784"
+    },
+    {
+      "english": "Let’s move forward, together, gently.",
+      "tamil": "நாம் சேர்ந்து, மெதுவாக முன்னே போவோம்.",
+      "transliteration": "Naam serndhu, medhuvaaga munner povom",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-08T07:25:34.197785"
     }
   ],
-  "last_updated": "2026-12-07T23:30:45.709465"
+  "last_updated": "2026-12-08T07:25:34.197787"
 }
