@@ -9008,7 +9008,28 @@
       "transliteration": "Neengal mudinthaal eppothum vendumaanalum tamil payanpaduthungal.",
       "category": "Inspiration",
       "generated_at": "2026-12-09T16:07:11.842925"
+    },
+    {
+      "english": "Good evening, hope your day went well.",
+      "tamil": "மாலை வணக்கம், உங்கள் நாள் நன்றாக போயதா?",
+      "transliteration": "Maalai vanakkam, ungal naal nandraaga poiyadhaa?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T00:31:45.769888"
+    },
+    {
+      "english": "I’m learning Tamil, please be patient.",
+      "tamil": "நான் தமிழ் கற்றுக்கொண்டு இருக்கிறேன், கொஞ்சம் பொறுங்கள்.",
+      "transliteration": "Naan tamil katrukkondu irukkiren, konjam porungal.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T00:31:45.769909"
+    },
+    {
+      "english": "What does this mean in Tamil?",
+      "tamil": "இதன் அர்த்தம் தமிழ்-ல என்ன?",
+      "transliteration": "Idhan artham tamil-la enna?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-10T00:31:45.769912"
     }
   ],
-  "last_updated": "2026-12-09T16:07:11.842927"
+  "last_updated": "2026-12-10T00:31:45.769914"
 }
