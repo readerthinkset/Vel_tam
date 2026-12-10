@@ -9050,7 +9050,28 @@
       "transliteration": "Indru thanampikkaiyudan peesuvean, medhuvaaga",
       "category": "Confidence",
       "generated_at": "2026-12-10T10:08:38.802127"
+    },
+    {
+      "english": "Help me, I’m in danger, please.",
+      "tamil": "தயவுசெய்து உதவுங்கள், நான் ஆபத்தில் இருக்கிறேன்.",
+      "transliteration": "Thayavuseythu uthavungal, naan aabatthil irukkiren.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T17:48:48.846831"
+    },
+    {
+      "english": "Are you hurt? Please answer me.",
+      "tamil": "நீங்கள் காயமா? தயவுசெய்து பதில் சொல்லுங்கள்.",
+      "transliteration": "Neengal kaayamaa? Thayavuseythu pathil sollungal.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T17:48:48.846846"
+    },
+    {
+      "english": "Call the police, something isn’t right.",
+      "tamil": "போலீஸை அழையுங்கள், எல்லாம் சரியில்லை.",
+      "transliteration": "Poli sai alaiyungal, ellam sariyillai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-10T17:48:48.846847"
     }
   ],
-  "last_updated": "2026-12-10T10:08:38.802128"
+  "last_updated": "2026-12-10T17:48:48.846849"
 }
