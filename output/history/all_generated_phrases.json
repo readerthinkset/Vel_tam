@@ -9029,7 +9029,28 @@
       "transliteration": "Idhan artham tamil-la enna?",
       "category": "Common Expressions",
       "generated_at": "2026-12-10T00:31:45.769912"
+    },
+    {
+      "english": "You’ve practiced, you can speak now.",
+      "tamil": "நீங்கள் பயிற்சி செய்தீர்கள், இப்போது பேசலாம்.",
+      "transliteration": "Neengal payirchi seidheergaL, ippo peesalaam",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T10:08:38.802110"
+    },
+    {
+      "english": "Take your time, you’re doing well.",
+      "tamil": "நிதானமாக எடுத்துக்கொள்ளுங்கள், நன்றாக இருக்கிறீர்கள்.",
+      "transliteration": "Nithaanamaaga eduthukkollungaL, nandraaga irukkiReergaL",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T10:08:38.802125"
+    },
+    {
+      "english": "I’ll speak with confidence today, slowly.",
+      "tamil": "இன்று தன்னம்பிக்கையுடன் பேசுவேன், மெதுவாக.",
+      "transliteration": "Indru thanampikkaiyudan peesuvean, medhuvaaga",
+      "category": "Confidence",
+      "generated_at": "2026-12-10T10:08:38.802127"
     }
   ],
-  "last_updated": "2026-12-10T00:31:45.769914"
+  "last_updated": "2026-12-10T10:08:38.802128"
 }
