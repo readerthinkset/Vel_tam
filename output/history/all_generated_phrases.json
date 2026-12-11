@@ -9071,7 +9071,28 @@
       "transliteration": "Poli sai alaiyungal, ellam sariyillai.",
       "category": "Emergency",
       "generated_at": "2026-12-10T17:48:48.846847"
+    },
+    {
+      "english": "Hi, hope you’re doing great today.",
+      "tamil": "வணக்கம், இன்று நீங்க ரொம்ப நல்லா இருப்பீங்க என்று நம்புறேன்.",
+      "transliteration": "Vanakkam, indru neenga romba nallaa iruppeenga endru namburen.",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T03:08:15.217542"
+    },
+    {
+      "english": "Hello! Ready to start our conversation?",
+      "tamil": "வணக்கம்! நம்ம உரையாடலைத் தொடங்க தயாரா?",
+      "transliteration": "Vanakkam! Namma uraiyadalai thodanga thayaaraa?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T03:08:15.217555"
+    },
+    {
+      "english": "Good morning, how’s your day going?",
+      "tamil": "காலை வணக்கம், உங்கள் நாள் எப்படி போகுது?",
+      "transliteration": "Kaalai vanakkam, ungal naal eppadi poguthu?",
+      "category": "Greetings",
+      "generated_at": "2026-12-11T03:08:15.217556"
     }
   ],
-  "last_updated": "2026-12-10T17:48:48.846849"
+  "last_updated": "2026-12-11T03:08:15.217557"
 }
