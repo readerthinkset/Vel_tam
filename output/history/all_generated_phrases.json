@@ -9239,7 +9239,28 @@
       "transliteration": "Indru, ungalaal mudiyum mīthum gavanam.",
       "category": "Positive Life",
       "generated_at": "2026-12-13T09:26:36.554642"
+    },
+    {
+      "english": "Could you tell me the hour, please?",
+      "tamil": "தயவுசெய்து மணி சொல்லுவீங்களா?",
+      "transliteration": "Tayavu seydhu mani solluveengalaa?",
+      "category": "Time",
+      "generated_at": "2026-12-13T17:00:35.806051"
+    },
+    {
+      "english": "My watch says it’s 7:10.",
+      "tamil": "என் கடிகாரம் ஏழு பத்து சொல்கிறது.",
+      "transliteration": "En kadikaaram ezhu paththu solgirathu.",
+      "category": "Time",
+      "generated_at": "2026-12-13T17:00:35.806063"
+    },
+    {
+      "english": "It’s getting late, isn’t it?",
+      "tamil": "இப்போது நேரம் தாமதமாகுது, இல்லையா?",
+      "transliteration": "Ippa நேரம் thaamathamaaguthu, illaiyaa?",
+      "category": "Time",
+      "generated_at": "2026-12-13T17:00:35.806065"
     }
   ],
-  "last_updated": "2026-12-13T09:26:36.554644"
+  "last_updated": "2026-12-13T17:00:35.806067"
 }
