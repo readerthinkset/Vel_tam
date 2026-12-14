@@ -9302,7 +9302,28 @@
       "transliteration": "En ennangal kaaththirukkalaam, naan oyvedukkiren.",
       "category": "Inner Peace",
       "generated_at": "2026-12-14T09:50:45.151577"
+    },
+    {
+      "english": "Do you have it in black?",
+      "tamil": "கருப்பில் இது இருக்கா?",
+      "transliteration": "Karuppil idhu irukkaa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:31:29.888447"
+    },
+    {
+      "english": "Which size should I get?",
+      "tamil": "எனக்கு எந்த அளவு சரி?",
+      "transliteration": "Enakku entha alavu sari?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:31:29.888459"
+    },
+    {
+      "english": "I’d like to compare two options.",
+      "tamil": "இரண்டு தேர்வையும் ஒப்பிடலாமா?",
+      "transliteration": "Irandu thervaiyum oppida laamaa?",
+      "category": "Shopping",
+      "generated_at": "2026-12-14T18:31:29.888461"
     }
   ],
-  "last_updated": "2026-12-14T09:50:45.151578"
+  "last_updated": "2026-12-14T18:31:29.888463"
 }
