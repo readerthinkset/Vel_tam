@@ -9344,7 +9344,28 @@
       "transliteration": "Indraiya ungal aadharavukku romba nandri.",
       "category": "Gratitude",
       "generated_at": "2026-12-15T07:15:55.751234"
+    },
+    {
+      "english": "Come here, love, just a little.",
+      "tamil": "வா இங்கே, காதலே, கொஞ்சம் அருகில்.",
+      "transliteration": "Vaa ingke, kaadhalee, konjam arugil",
+      "category": "Love",
+      "generated_at": "2026-12-15T15:55:27.680166"
+    },
+    {
+      "english": "I miss you, even when I’m busy.",
+      "tamil": "நான் பிஸியாக இருந்தாலும் உன்னை நினைக்கிறேன்.",
+      "transliteration": "Naan bisi-aag irundhaalum unnai ninaikkiren",
+      "category": "Love",
+      "generated_at": "2026-12-15T15:55:27.680177"
+    },
+    {
+      "english": "Your hand feels calm in mine.",
+      "tamil": "உன் கை என் கையில் அமைதியாய் இருக்கும்.",
+      "transliteration": "Un kai en kaiyil amaidhyaai irukkum",
+      "category": "Love",
+      "generated_at": "2026-12-15T15:55:27.680179"
     }
   ],
-  "last_updated": "2026-12-15T07:15:55.751236"
+  "last_updated": "2026-12-15T15:55:27.680181"
 }
