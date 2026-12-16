@@ -9428,7 +9428,28 @@
       "transliteration": "En petror adutha vaaram varukiraarkal.",
       "category": "Family Terms",
       "generated_at": "2026-12-16T09:42:25.300398"
+    },
+    {
+      "english": "How do I get to the beach?",
+      "tamil": "கடற்கரைக்குப் போவது எப்படி?",
+      "transliteration": "Kadarkaraikku povathu eppadi?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T13:58:02.632667"
+    },
+    {
+      "english": "What time does the last bus leave?",
+      "tamil": "கடைசி பஸ் எத்தனை மணிக்கு போகும்?",
+      "transliteration": "Kadasi bus eththanai manikku pogum?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T13:58:02.632679"
+    },
+    {
+      "english": "Is there a restroom nearby, please?",
+      "tamil": "அருகில் கழிப்பிடம் இருக்கா?",
+      "transliteration": "Arugil kazhippidam irukka?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T13:58:02.632681"
     }
   ],
-  "last_updated": "2026-12-16T09:42:25.300400"
+  "last_updated": "2026-12-16T13:58:02.632683"
 }
