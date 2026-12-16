@@ -9407,7 +9407,28 @@
       "transliteration": "Nee enathu naalai innum leis'aakkuraai.",
       "category": "Joy",
       "generated_at": "2026-12-16T04:39:03.122229"
+    },
+    {
+      "english": "My father is cooking tonight.",
+      "tamil": "என் அப்பா இன்று இரவு சமைக்கிறார்.",
+      "transliteration": "En appaa indru iravu samaikkiraar.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T09:42:25.300380"
+    },
+    {
+      "english": "Your mother is waiting for us.",
+      "tamil": "உங்கள் அம்மா எங்களை காத்திருக்கிறார்.",
+      "transliteration": "Ungal amma emkala kaathirukkiraar.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T09:42:25.300396"
+    },
+    {
+      "english": "My parents are coming next week.",
+      "tamil": "என் பெற்றோர் அடுத்த வாரம் வருகிறார்கள்.",
+      "transliteration": "En petror adutha vaaram varukiraarkal.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-16T09:42:25.300398"
     }
   ],
-  "last_updated": "2026-12-16T04:39:03.122231"
+  "last_updated": "2026-12-16T09:42:25.300400"
 }
