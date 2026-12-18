@@ -9533,7 +9533,28 @@
       "transliteration": "Naan pesina vidhathukku ennai manniyungal.",
       "category": "Forgiveness",
       "generated_at": "2026-12-17T16:14:04.023857"
+    },
+    {
+      "english": "Can I see today’s specials, please?",
+      "tamil": "இன்றைய ஸ்பெஷல்ஸ் என்ன இருக்கிறது, சொல்லுங்கள்.",
+      "transliteration": "Indraiya speshals enna irukkiradhu, sollungal.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T01:13:06.158546"
+    },
+    {
+      "english": "Do you have mild options for me?",
+      "tamil": "எனக்கு மைல்டு வேண்டும், இருக்கா?",
+      "transliteration": "Enakku mildu vendum, irukkā?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T01:13:06.158558"
+    },
+    {
+      "english": "What’s the most popular dish here?",
+      "tamil": "இங்கே அதிகம் பேரு வாங்குறது எது?",
+      "transliteration": "Inge athigam peru vaanguradhu edhu?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-18T01:13:06.158560"
     }
   ],
-  "last_updated": "2026-12-17T16:14:04.023859"
+  "last_updated": "2026-12-18T01:13:06.158562"
 }
