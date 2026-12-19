@@ -9638,7 +9638,28 @@
       "transliteration": "Ennudan irungal, enakku bayamaaga ullathu.",
       "category": "Emergency",
       "generated_at": "2026-12-19T08:53:50.821051"
+    },
+    {
+      "english": "Keep going, even when you’re tired.",
+      "tamil": "சோர்ந்தாலும் தொடருங்கள், தொடர்ந்து.",
+      "transliteration": "Sornthaalum thodarungal, thodarndhu.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T15:19:04.225991"
+    },
+    {
+      "english": "Be brave, speak even a little.",
+      "tamil": "துணிச்சலாக இருங்கள், கொஞ்சம் பேசுங்கள்.",
+      "transliteration": "Thunichalaga irungal, konjam pesungal.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T15:19:04.226002"
+    },
+    {
+      "english": "Tamil helps, when you listen first.",
+      "tamil": "முதலில் கேட்கும்போது தமிழ் உதவும்.",
+      "transliteration": "Muthalil ketkumbodhu thamizh udhavum.",
+      "category": "Growth",
+      "generated_at": "2026-12-19T15:19:04.226004"
     }
   ],
-  "last_updated": "2026-12-19T08:53:50.821053"
+  "last_updated": "2026-12-19T15:19:04.226006"
 }
