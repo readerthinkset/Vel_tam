@@ -9617,7 +9617,28 @@
       "transliteration": "Unggaḷ karuththu theḷivāka irukkiṟathu, muḻumaiyāka illaiyenṛāl um.",
       "category": "Confidence",
       "generated_at": "2026-12-19T01:01:04.144737"
+    },
+    {
+      "english": "Please call emergency services for me.",
+      "tamil": "தயவு செய்து எனக்காக அவசர சேவைகளை அழையுங்கள்.",
+      "transliteration": "Thayavu seithu enakkaga avasara sevaigalai azhaiyungal.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T08:53:50.821038"
+    },
+    {
+      "english": "I need help urgently, something’s wrong.",
+      "tamil": "எனக்கு உடனடி உதவி வேண்டும், ஏதோ சரியில்லை.",
+      "transliteration": "Enakku udanadi uthavi vendum, yedho sariyillai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T08:53:50.821048"
+    },
+    {
+      "english": "Stay with me, I’m scared.",
+      "tamil": "என்னுடன் இருங்கள், எனக்கு பயமாக உள்ளது.",
+      "transliteration": "Ennudan irungal, enakku bayamaaga ullathu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-19T08:53:50.821051"
     }
   ],
-  "last_updated": "2026-12-19T01:01:04.144739"
+  "last_updated": "2026-12-19T08:53:50.821053"
 }
