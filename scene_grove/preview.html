@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Velocity · Grove Quest</title>
+<link rel="stylesheet" href="script-font.css">
+<link rel="stylesheet" href="grove.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="world" width="1080" height="1920"></canvas>
+
+  <div id="hud">
+    <div id="topbar">
+      <div class="tb-flag"><img id="flagImg" alt=""></div>
+      <div class="brand-text"><b id="brandTop">VELOCITY</b><span id="brandBottom">SPANISH</span></div>
+    </div>
+    <div id="stats">
+      <div class="pill stat" id="coinPill"><svg viewBox="0 0 40 40" class="coin-ico"><circle cx="20" cy="20" r="17" fill="#FFC62E" stroke="#C98A0A" stroke-width="3"/><circle cx="20" cy="20" r="10" fill="none" stroke="#FFE58A" stroke-width="3"/></svg><b id="coins">0</b></div>
+      <div class="pill stat" id="xpPill"><svg viewBox="0 0 40 40" class="star-ico"><path d="M20 3 L25 15 L38 16 L28 25 L31 38 L20 31 L9 38 L12 25 L2 16 L15 15Z" fill="#FFD84D" stroke="#C98A0A" stroke-width="2.5" stroke-linejoin="round"/></svg><b id="xp">0</b><i>XP</i></div>
+    </div>
+    <div id="track"><span class="track-label">QUEST</span>
+      <div class="vine"><div class="vine-fill" id="vineFill"></div></div>
+      <div class="node" id="node0"><span>1</span></div>
+      <div class="node" id="node1"><span>2</span></div>
+      <div class="node" id="node2"><span>3</span></div>
+      <div class="chest" id="chest"><svg viewBox="0 0 64 56"><rect x="6" y="22" width="52" height="30" rx="6" fill="#B5652B" stroke="#6B3510" stroke-width="4"/><path d="M6 26 C6 8 58 8 58 26Z" fill="#D9843F" stroke="#6B3510" stroke-width="4"/><rect x="27" y="22" width="10" height="14" rx="3" fill="#FFD84D" stroke="#6B3510" stroke-width="3"/></svg></div>
+    </div>
+  </div>
+
+  <div id="hook">
+    <div class="hook-q">Can you say these<br>in <span id="hookLang">Spanish</span>?</div>
+    <div class="hook-sub"><b id="hookN">3</b> quests · guess before <span class="heroName">Sprout</span>!</div>
+  </div>
+
+  <div id="quest" class="card">
+    <div class="card-head">
+      <span class="ribbon" id="questNo">QUEST 1/3</span>
+      <span class="chip" id="questCat">Love</span>
+      <span class="lang-label en-tag"><i class="dot en"></i>ENGLISH</span>
+    </div>
+    <div id="enText" class="en-text"></div>
+  </div>
+
+  <div id="guess" class="card">
+    <div class="g-ring"><svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="52"/><circle id="gArc" class="g-arc" cx="60" cy="60" r="52"/></svg><b id="gNum">3</b></div>
+    <div class="g-text"><b>GUESS IT!</b><span>Say it in <i id="gLang">Spanish</i> first!</span></div>
+  </div>
+
+  <div id="answer" class="card">
+    <div class="lang-label gold"><i class="dot nat"></i><span id="natLabel">ESPAÑOL</span></div>
+    <div id="tiles" class="tiles"></div>
+    <div id="sayLike" class="say-like"><span class="say-tag" id="sayTag">SAY IT LIKE</span><span id="sayText"></span></div>
+  </div>
+
+  <div id="turn"><div class="mic"><svg viewBox="0 0 40 40"><rect x="13" y="4" width="14" height="22" rx="7" fill="#fff"/><path d="M8 19 C8 33 32 33 32 19" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M20 31 V37" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><i class="ring r1"></i><i class="ring r2"></i></div><b>YOUR TURN · SAY IT!</b></div>
+
+  <div id="praise"><span id="praiseText">PERFECT!</span><b>+10 XP</b></div>
+
+  <div id="outro">
+    <div class="outro-ribbon">QUEST COMPLETE!</div>
+    <div class="outro-stars"><i id="star0">★</i><i id="star1">★</i><i id="star2">★</i></div>
+    <div class="outro-xp" id="outroXp">+30 XP</div>
+    <div id="ask">How many did you get?<br><b>Comment <span id="askNums">1, 2 or 3</span>!</b></div>
+    <div class="outro-follow"><svg class="bell" viewBox="0 0 40 40"><path d="M20 5 C12 5 10 12 10 18 V25 L6 30 H34 L30 25 V18 C30 12 28 5 20 5Z" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5" stroke-linejoin="round"/><circle cx="20" cy="33" r="4" fill="#FFD84D" stroke="#7A4A00" stroke-width="2.5"/></svg><b>FOLLOW</b><span id="outroHandle">@velocityspanish</span></div>
+  </div>
+
+  <canvas id="fx" width="1080" height="1920"></canvas>
+</div>
+<script src="worlds.js"></script>
+<script src="characters.js"></script>
+<script>window.__TIMELINE__ = {"brand": "VELOCITY TAMIL", "brand_top": "VELOCITY", "brand_bottom": "TAMIL", "handle": "@velocitytamil", "language": {"name": "Tamil", "native": "தமிழ்", "native_label": "தமிழ்", "translit_label": "SAY IT LIKE", "rtl": false, "char_tiles": false, "flag": "in"}, "category": {"english": "Confidence", "native": "நம்பிக்கை", "icon": "shield", "accent": "#1CB0F6"}, "theme_id": "duo", "theme": {"name": "Duo Green", "bg": "#58CC02", "bg2": "#8FE63D", "card": "#FFFDF6", "ink": "#263A0A", "colors": ["#FFC800", "#1CB0F6", "#FF4B4B", "#CE82FF", "#FF9600"], "worlds": ["#58CC02", "#8FE63D", "#1CB0F6", "#FFC800", "#FF8FA3"]}, "recipe": {"id": "grove-3", "theme": "duo", "phrases": 3, "pace": "standard", "music": "bright", "hook": "question", "style": "grove", "intro": 1.3, "outro": 3.6, "guess": 1.6, "native_rate": "-22%", "set": "lake", "cast": {"hero": "koala"}}, "style": "grove", "set": "lake", "cast": {"hero": "koala"}, "hook": "CAN YOU SAY IT?", "music": "bright", "streak": 7, "xp": 30, "intro": {"start": 0.0, "end": 1.3}, "phrases": [{"index": 0, "english": "Your meaning is clear, even imperfect.", "native": "உங்கள் கருத்து தெளிவாக இருக்கிறது, முழுமையாக இல்லையென்றாலும்.", "transliteration": "Unggaḷ karuththu theḷivāka irukkiṟathu, muḻumaiyāka illaiyenṛāl um.", "start": 1.3, "end": 19.434, "en_start": 1.68, "en_end": 4.584, "guess_start": 4.704, "nat_reveal": 6.604, "vi_start": 6.804, "vi_end": 12.444, "vi_repeat_start": 13.094, "vi_repeat_end": 18.734, "en_words": [{"t0": 1.78, "t1": 1.971}, {"t0": 1.984, "t1": 2.341}, {"t0": 2.354, "t1": 2.469}, {"t0": 2.482, "t1": 2.941}, {"t0": 3.196, "t1": 3.425}, {"t0": 3.438, "t1": 4.203}], "vi_words": [{"t0": 6.918, "t1": 7.399, "text": "உங்கள்"}, {"t0": 7.415, "t1": 8.04, "text": "கருத்து"}, {"t0": 8.056, "t1": 8.777, "text": "தெளிவாக"}, {"t0": 8.793, "t1": 9.69, "text": "இருக்கிறது,"}, {"t0": 9.947, "t1": 10.908, "text": "முழுமையாக"}, {"t0": 10.924, "t1": 12.207, "text": "இல்லையென்றாலும்."}], "vi_words_repeat": [{"t0": 13.208, "t1": 13.689, "text": "உங்கள்"}, {"t0": 13.705, "t1": 14.33, "text": "கருத்து"}, {"t0": 14.346, "t1": 15.067, "text": "தெளிவாக"}, {"t0": 15.083, "t1": 15.98, "text": "இருக்கிறது,"}, {"t0": 16.237, "t1": 17.198, "text": "முழுமையாக"}, {"t0": 17.214, "t1": 18.497, "text": "இல்லையென்றாலும்."}]}, {"index": 1, "english": "It’s okay to pause, then speak.", "native": "நிறுத்தி யோசித்தாலும் பரவாயில்லை, பிறகு பேசுங்கள்.", "transliteration": "Niṟutti yōsiththālum paravāyillai, piṟagu pēsungaḷ.", "start": 19.434, "end": 35.144, "en_start": 19.814, "en_end": 22.07, "guess_start": 22.19, "nat_reveal": 24.09, "vi_start": 24.29, "vi_end": 29.042, "vi_repeat_start": 29.692, "vi_repeat_end": 34.444, "en_words": [{"t0": 19.914, "t1": 20.156}, {"t0": 20.169, "t1": 20.399}, {"t0": 20.411, "t1": 20.488}, {"t0": 20.501, "t1": 20.985}, {"t0": 21.011, "t1": 21.215}, {"t0": 21.228, "t1": 21.687}], "vi_words": [{"t0": 24.404, "t1": 25.013, "text": "நிறுத்தி"}, {"t0": 25.029, "t1": 26.087, "text": "யோசித்தாலும்"}, {"t0": 26.103, "t1": 27.161, "text": "பரவாயில்லை,"}, {"t0": 27.433, "t1": 27.866, "text": "பிறகு"}, {"t0": 27.882, "t1": 28.811, "text": "பேசுங்கள்."}], "vi_words_repeat": [{"t0": 29.806, "t1": 30.415, "text": "நிறுத்தி"}, {"t0": 30.431, "t1": 31.489, "text": "யோசித்தாலும்"}, {"t0": 31.505, "t1": 32.563, "text": "பரவாயில்லை,"}, {"t0": 32.835, "t1": 33.268, "text": "பிறகு"}, {"t0": 33.284, "t1": 34.213, "text": "பேசுங்கள்."}]}, {"index": 2, "english": "You’re making progress, keep going.", "native": "நீங்கள் முன்னேறுகிறீர்கள், தொடர்ந்து பேசுங்கள்.", "transliteration": "Nīṅgaḷ munnerugaḷīrgaḷ, toṭarnthu pēsungaḷ.", "start": 35.144, "end": 49.582, "en_start": 35.524, "en_end": 37.9, "guess_start": 38.02, "nat_reveal": 39.92, "vi_start": 40.12, "vi_end": 44.176, "vi_repeat_start": 44.826, "vi_repeat_end": 48.882, "en_words": [{"t0": 35.624, "t1": 35.854}, {"t0": 35.866, "t1": 36.185}, {"t0": 36.198, "t1": 36.836}, {"t0": 36.912, "t1": 37.104}, {"t0": 37.116, "t1": 37.512}], "vi_words": [{"t0": 40.234, "t1": 40.939, "text": "நீங்கள்"}, {"t0": 40.955, "t1": 42.285, "text": "முன்னேறுகிறீர்கள்,"}, {"t0": 42.542, "t1": 43.039, "text": "தொடர்ந்து"}, {"t0": 43.055, "t1": 43.936, "text": "பேசுங்கள்."}], "vi_words_repeat": [{"t0": 44.94, "t1": 45.645, "text": "நீங்கள்"}, {"t0": 45.661, "t1": 46.991, "text": "முன்னேறுகிறீர்கள்,"}, {"t0": 47.248, "t1": 47.745, "text": "தொடர்ந்து"}, {"t0": 47.761, "t1": 48.642, "text": "பேசுங்கள்."}]}], "outro": {"start": 49.582, "end": 53.182}, "duration": 53.182, "fps": 30, "thumb_t": 24.94, "sfx": [{"t": 0.2, "kind": "pop", "gain": 0.32}, {"t": 1.05, "kind": "chime", "gain": 0.24}, {"t": 4.854, "kind": "pop", "gain": 0.14}, {"t": 5.287, "kind": "pop", "gain": 0.14}, {"t": 5.721, "kind": "pop", "gain": 0.14}, {"t": 6.604, "kind": "pop", "gain": 0.38}, {"t": 13.094, "kind": "pop", "gain": 0.22}, {"t": 18.754, "kind": "ding", "gain": 0.18}, {"t": 22.34, "kind": "pop", "gain": 0.14}, {"t": 22.773, "kind": "pop", "gain": 0.14}, {"t": 23.207, "kind": "pop", "gain": 0.14}, {"t": 24.09, "kind": "pop", "gain": 0.38}, {"t": 29.692, "kind": "pop", "gain": 0.22}, {"t": 34.464, "kind": "ding", "gain": 0.18}, {"t": 38.17, "kind": "pop", "gain": 0.14}, {"t": 38.603, "kind": "pop", "gain": 0.14}, {"t": 39.037, "kind": "pop", "gain": 0.14}, {"t": 39.92, "kind": "pop", "gain": 0.38}, {"t": 44.826, "kind": "pop", "gain": 0.22}, {"t": 48.902, "kind": "ding", "gain": 0.18}, {"t": 49.782, "kind": "success", "gain": 0.35}, {"t": 51.132, "kind": "sparkle", "gain": 0.22}], "fx": [{"t": 1.2, "x": 540, "y": 900, "count": 30, "power": 0.85}, {"t": 1.72, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 6.634, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 18.774, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 19.854, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 24.12, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 34.484, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 35.564, "x": 900, "y": 300, "count": 12, "power": 0.55}, {"t": 39.95, "x": 540, "y": 900, "count": 34, "power": 0.95}, {"t": 48.922, "x": 540, "y": 1180, "count": 18, "power": 0.7}, {"t": 49.932, "x": 540, "y": 760, "count": 28, "power": 0.85}, {"t": 51.232, "x": 540, "y": 1040, "count": 22, "power": 0.8}], "estimate": 53.182}; window.__AUDIO_SRC__ = "../../../../../../../../../AppData/Local/Temp/claude/s/660920987794/scratchpad/tests/Vel_tam/lessons/Confidence_20261219_100617/mix.wav";</script>
+<script src="scene.js"></script>
+</body>
+</html>
