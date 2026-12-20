@@ -9701,7 +9701,28 @@
       "transliteration": "Unnaal mudiyum, pinvaangaathe",
       "category": "Perseverance",
       "generated_at": "2026-12-20T08:59:50.759472"
+    },
+    {
+      "english": "I have six oranges, today.",
+      "tamil": "இன்று எனக்கு ஆறு ஆரஞ்சுகள் இருக்கிறது.",
+      "transliteration": "Indru enakku aaru aaranjukal irukkirathu",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T15:30:33.720246"
+    },
+    {
+      "english": "Please give me seven eggs, now.",
+      "tamil": "தயவு செய்து எனக்கு ஏழு முட்டைகள் கொடுங்கள், இப்போது.",
+      "transliteration": "Thayavu seythu enakku ezhu muttaigal kodungal, ippo",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T15:30:33.720257"
+    },
+    {
+      "english": "Can I buy eight mangoes, please?",
+      "tamil": "தயவு செய்து எட்டு மாம்பழங்கள் வாங்கலாமா?",
+      "transliteration": "Thayavu seythu ettu maambazhangal vaangalamaa",
+      "category": "Numbers",
+      "generated_at": "2026-12-20T15:30:33.720258"
     }
   ],
-  "last_updated": "2026-12-20T08:59:50.759474"
+  "last_updated": "2026-12-20T15:30:33.720259"
 }
