@@ -9680,7 +9680,28 @@
       "transliteration": "Ungalin paadhangalai unarndhu, medhuvaaga sari seidhu, thodarungal.",
       "category": "Balance",
       "generated_at": "2026-12-20T00:25:05.604094"
+    },
+    {
+      "english": "Stay with it, keep going steadily.",
+      "tamil": "உன்னோடு இரு, மெதுவாக தொடர்ந்து போ",
+      "transliteration": "Unna odu iru, methuvaaga thodarnthu po",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T08:59:50.759454"
+    },
+    {
+      "english": "Take the next step, then another.",
+      "tamil": "அடுத்த படி போடு, பிறகு இன்னொரு படி",
+      "transliteration": "Adutha padi podu, piragu innooru padi",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T08:59:50.759470"
+    },
+    {
+      "english": "You’ve got this, don’t back away.",
+      "tamil": "உன்னால் முடியும், பின்வாங்காதே",
+      "transliteration": "Unnaal mudiyum, pinvaangaathe",
+      "category": "Perseverance",
+      "generated_at": "2026-12-20T08:59:50.759472"
     }
   ],
-  "last_updated": "2026-12-20T00:25:05.604096"
+  "last_updated": "2026-12-20T08:59:50.759474"
 }
