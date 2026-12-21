@@ -9722,7 +9722,28 @@
       "transliteration": "Thayavu seythu ettu maambazhangal vaangalamaa",
       "category": "Numbers",
       "generated_at": "2026-12-20T15:30:33.720258"
+    },
+    {
+      "english": "Can you open this for me, please?",
+      "tamil": "தயவு செய்து இதை திறந்து தர முடியுமா?",
+      "transliteration": "Thayavu seythu idhai thiranthu thara mudiyumaa?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:54:32.366152"
+    },
+    {
+      "english": "I want to buy a bottle of water.",
+      "tamil": "எனக்கு ஒரு பாட்டில் தண்ணீர் வேண்டும்.",
+      "transliteration": "Enakku oru paattil thanneer vendum.",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:54:32.366168"
+    },
+    {
+      "english": "Where can I sit comfortably?",
+      "tamil": "நான் வசதியாக எங்கே உட்காரலாம்?",
+      "transliteration": "Naan vasathiyaaga enge utkaaralaam?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-21T00:54:32.366170"
     }
   ],
-  "last_updated": "2026-12-20T15:30:33.720259"
+  "last_updated": "2026-12-21T00:54:32.366172"
 }
