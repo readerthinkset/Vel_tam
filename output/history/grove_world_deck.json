@@ -1,6 +1,5 @@
 {
   "deck": [
-    "jungle",
     "snow",
     "islands",
     "beach",
@@ -21,7 +20,8 @@
     "rainbow",
     "nightglow",
     "autumn",
-    "aurora"
+    "aurora",
+    "jungle"
   ],
-  "updated": "2026-12-22T03:24:41.747379"
+  "updated": "2026-12-22T09:50:17.916643"
 }

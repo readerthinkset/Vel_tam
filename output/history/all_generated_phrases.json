@@ -9806,7 +9806,28 @@
       "transliteration": "Mathiya unavukku innum thaamathamaa?",
       "category": "Time",
       "generated_at": "2026-12-22T03:24:51.254186"
+    },
+    {
+      "english": "You can handle this, step by step.",
+      "tamil": "நீ இதை சமாளிக்க முடியும், ஒவ்வொரு படியாக.",
+      "transliteration": "Nee idhai samaalikka mudiyum, ovvoru padiyaga.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T09:50:27.154898"
+    },
+    {
+      "english": "Stay calm, your strength is coming.",
+      "tamil": "அமைதியாக இரு, உன் பலம் வரும்.",
+      "transliteration": "Amaidhiyaaga iru, un balam varum.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T09:50:27.154909"
+    },
+    {
+      "english": "Even today, keep your head up.",
+      "tamil": "இன்றும் கூட, தலை நிமிர்ந்து இரு.",
+      "transliteration": "Indrum kooda, thalai nimirndhu iru.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T09:50:27.154912"
     }
   ],
-  "last_updated": "2026-12-22T03:24:51.254187"
+  "last_updated": "2026-12-22T09:50:27.154914"
 }
