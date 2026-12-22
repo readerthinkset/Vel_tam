@@ -9785,7 +9785,28 @@
       "transliteration": "Sandeham vandhaal, thayavaaga irungal",
       "category": "Wisdom",
       "generated_at": "2026-12-21T19:39:10.518338"
+    },
+    {
+      "english": "What time is it, exactly?",
+      "tamil": "இப்போது சரியான நேரம் என்ன?",
+      "transliteration": "Ippozhuthu saariyaana neram enna?",
+      "category": "Time",
+      "generated_at": "2026-12-22T03:24:51.254172"
+    },
+    {
+      "english": "Is it still early this morning?",
+      "tamil": "இன்னும் காலை நேரமா?",
+      "transliteration": "Innum kaalai neramaa?",
+      "category": "Time",
+      "generated_at": "2026-12-22T03:24:51.254184"
+    },
+    {
+      "english": "Is it late for lunch yet?",
+      "tamil": "மதிய உணவுக்கு இன்னும் தாமதமா?",
+      "transliteration": "Mathiya unavukku innum thaamathamaa?",
+      "category": "Time",
+      "generated_at": "2026-12-22T03:24:51.254186"
     }
   ],
-  "last_updated": "2026-12-21T19:39:10.518340"
+  "last_updated": "2026-12-22T03:24:51.254187"
 }
