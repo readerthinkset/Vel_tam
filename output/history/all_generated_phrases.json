@@ -9848,7 +9848,28 @@
       "transliteration": "Indru ungal manam paadhukāppāga uṇarattum.",
       "category": "Happiness",
       "generated_at": "2026-12-22T17:22:27.199652"
+    },
+    {
+      "english": "Hi, welcome to the neighborhood!",
+      "tamil": "வணக்கம், இந்தப் பகுதியில் வரவேற்கிறோம்!",
+      "transliteration": "Vaṇakkam, intha paakkathil varavēkirōm!",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T01:57:14.973312"
+    },
+    {
+      "english": "Good morning, hope you slept well.",
+      "tamil": "காலை வணக்கம், நன்றாக உறங்கினீர்களா?",
+      "transliteration": "Kaalai vaṇakkam, naṉraaga uṟaṅgiṉīrgaḷaa?",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T01:57:14.973323"
+    },
+    {
+      "english": "Hey, it’s great to see you again.",
+      "tamil": "ஏய், உன்னை மீண்டும் பார்க்க ரொம்ப சந்தோஷம்.",
+      "transliteration": "Aei, unnai mīṇdum paarkka romba santhōṣam.",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T01:57:14.973324"
     }
   ],
-  "last_updated": "2026-12-22T17:22:27.199654"
+  "last_updated": "2026-12-23T01:57:14.973326"
 }
