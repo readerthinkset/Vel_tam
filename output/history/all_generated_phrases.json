@@ -9869,7 +9869,28 @@
       "transliteration": "Aei, unnai mīṇdum paarkka romba santhōṣam.",
       "category": "Greetings",
       "generated_at": "2026-12-23T01:57:14.973324"
+    },
+    {
+      "english": "I’m not sure, can you check?",
+      "tamil": "எனக்கு உறுதி இல்லை, நீங்கள் பார்த்துச் சொல்லுங்கள்.",
+      "transliteration": "Enakku uruthi illai, neenga paarthu sollungal",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T09:33:26.603296"
+    },
+    {
+      "english": "What do you recommend here?",
+      "tamil": "இங்கே நீங்கள் என்ன பரிந்துரைப்பீர்கள்?",
+      "transliteration": "Inge neenga enna parinthuraippeerga",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T09:33:26.603308"
+    },
+    {
+      "english": "I have a question about this.",
+      "tamil": "இதுபற்றி எனக்கு ஒரு கேள்வி இருக்கிறது.",
+      "transliteration": "Ithupattri enakku oru kelvi irukkirathu",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-23T09:33:26.603309"
     }
   ],
-  "last_updated": "2026-12-23T01:57:14.973326"
+  "last_updated": "2026-12-23T09:33:26.603311"
 }
