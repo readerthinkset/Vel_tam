@@ -9974,7 +9974,28 @@
       "transliteration": "Nithaanamaaga eduthukkolla ungalukku urimai undu.",
       "category": "Positive Life",
       "generated_at": "2026-12-24T16:59:15.031210"
+    },
+    {
+      "english": "Hi, is this the right bus?",
+      "tamil": "வணக்கம், இது சரியான பஸ் தானா?",
+      "transliteration": "Vanakkam, idhu sariyana bus thaanaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-25T02:07:44.240249"
+    },
+    {
+      "english": "How much is a one-way ticket?",
+      "tamil": "ஒரு வழி டிக்கெட் எவ்வளவு?",
+      "transliteration": "Oru vazhi ticket evvalavu?",
+      "category": "Travel",
+      "generated_at": "2026-12-25T02:07:44.240265"
+    },
+    {
+      "english": "Which way does this bus go?",
+      "tamil": "இந்த பஸ் எந்த வழி போகும்?",
+      "transliteration": "Indha bus endha vazhi pogum?",
+      "category": "Travel",
+      "generated_at": "2026-12-25T02:07:44.240267"
     }
   ],
-  "last_updated": "2026-12-24T16:59:15.031212"
+  "last_updated": "2026-12-25T02:07:44.240269"
 }
