@@ -10079,7 +10079,28 @@
       "transliteration": "Naan ippoedhe mannikka thayaaraa.",
       "category": "Forgiveness",
       "generated_at": "2026-12-26T09:25:36.321635"
+    },
+    {
+      "english": "You’re not alone, I’m here.",
+      "tamil": "நீ தனியாக இல்லை, நான் இருக்கிறேன்.",
+      "transliteration": "Nee thaniyaaga illa, naan irukkiren.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:59:54.823808"
+    },
+    {
+      "english": "I’ll speak up, if you need.",
+      "tamil": "உனக்கு வேண்டுமென்றால், நான் பேசுவேன்.",
+      "transliteration": "Unakku vendumentraal, naan pesuven.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:59:54.823825"
+    },
+    {
+      "english": "Take it easy, we can try.",
+      "tamil": "சுலபமாக எடுத்துக்கோ, நாம் முயலலாம்.",
+      "transliteration": "Sulabamaaga eduthukko, naam muyalalam.",
+      "category": "Kindness",
+      "generated_at": "2026-12-26T15:59:54.823828"
     }
   ],
-  "last_updated": "2026-12-26T09:25:36.321637"
+  "last_updated": "2026-12-26T15:59:54.823830"
 }
