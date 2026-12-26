@@ -10037,7 +10037,28 @@
       "transliteration": "Eliya vaarthaigal payan paduthu, sariya pesu.",
       "category": "Success",
       "generated_at": "2026-12-25T16:59:28.067729"
+    },
+    {
+      "english": "Where is your mother right now?",
+      "tamil": "உங்கள் அம்மா இப்போ எங்கே இருக்கா?",
+      "transliteration": "Ungal amma ipo enge irukka?",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T02:00:53.754042"
+    },
+    {
+      "english": "My father is resting at home.",
+      "tamil": "என் அப்பா வீட்டில் ஓய்வெடுக்கிறார்.",
+      "transliteration": "En appa veettil oyvedukkiraar.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T02:00:53.754054"
+    },
+    {
+      "english": "I miss my brother a lot.",
+      "tamil": "எனக்கு என் அண்ணா ரொம்ப மிஸ் ஆகுது.",
+      "transliteration": "Enakku en annaa romba miss aaguthu.",
+      "category": "Family Terms",
+      "generated_at": "2026-12-26T02:00:53.754055"
     }
   ],
-  "last_updated": "2026-12-25T16:59:28.067731"
+  "last_updated": "2026-12-26T02:00:53.754057"
 }
