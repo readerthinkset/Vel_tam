@@ -10058,7 +10058,28 @@
       "transliteration": "Enakku en annaa romba miss aaguthu.",
       "category": "Family Terms",
       "generated_at": "2026-12-26T02:00:53.754055"
+    },
+    {
+      "english": "It’s fine, I’m letting it go.",
+      "tamil": "பரவாயில்லை, நான் விடுகிறேன்.",
+      "transliteration": "Paravaayillai, naan vidukiren.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T09:25:36.321617"
+    },
+    {
+      "english": "Please, don’t bring this up again.",
+      "tamil": "தயவுசெய்து இதை மீண்டும் பேசாதீங்க.",
+      "transliteration": "Thayavuseythu idhai meendum pesaatheenga.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T09:25:36.321633"
+    },
+    {
+      "english": "I’m willing to forgive, right now.",
+      "tamil": "நான் இப்போதே மன்னிக்கத் தயாரா.",
+      "transliteration": "Naan ippoedhe mannikka thayaaraa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-26T09:25:36.321635"
     }
   ],
-  "last_updated": "2026-12-26T02:00:53.754057"
+  "last_updated": "2026-12-26T09:25:36.321637"
 }
