@@ -10163,7 +10163,28 @@
       "transliteration": "Valithaalum thodarndhu po",
       "category": "Courage",
       "generated_at": "2026-12-27T16:46:52.750284"
+    },
+    {
+      "english": "Help, I’ve fallen, I can’t get up.",
+      "tamil": "உதவி செய்யுங்கள், நான் விழுந்துவிட்டேன், எழ முடியவில்லை.",
+      "transliteration": "Udavi seiyungal, naan vizhundhuvittēn, ezha mudiyavillai.",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T01:56:31.195016"
+    },
+    {
+      "english": "Quickly, call for medical help, please.",
+      "tamil": "விரைவாக, மருத்துவ உதவி அழையுங்கள், தயவு செய்து.",
+      "transliteration": "Viraivāga, maruthuva udhavi alaiyungal, thayavu seydhu.",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T01:56:31.195033"
+    },
+    {
+      "english": "I’m having severe pain, please help.",
+      "tamil": "எனக்கு கடும் வலி இருக்கிறது, உதவி செய்யுங்கள்.",
+      "transliteration": "Enakku kadum vali irukkiradhu, udhavi seiyungal.",
+      "category": "Emergency",
+      "generated_at": "2026-12-28T01:56:31.195035"
     }
   ],
-  "last_updated": "2026-12-27T16:46:52.750286"
+  "last_updated": "2026-12-28T01:56:31.195037"
 }
