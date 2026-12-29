@@ -10226,7 +10226,28 @@
       "transliteration": "Siriya munneeraththukkum perumai kol.",
       "category": "Growth",
       "generated_at": "2026-12-28T20:32:11.582539"
+    },
+    {
+      "english": "What times are you open today?",
+      "tamil": "இன்று நீங்கள் எப்போது திறக்கிறீர்கள்?",
+      "transliteration": "Inru neengal eppothu thirakkireergal?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T04:07:43.713216"
+    },
+    {
+      "english": "Do you have any starter suggestions?",
+      "tamil": "சாப்பாட்டுக்கு முன் ஏதாவது பரிந்துரைக்கிறீர்களா?",
+      "transliteration": "Saappaatukku mun ஏdhavathu parinthurakkireergalaa?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T04:07:43.713232"
+    },
+    {
+      "english": "Can I get this without spice?",
+      "tamil": "இதை காரம் இல்லாமல் தர முடியுமா?",
+      "transliteration": "Idhai karam illaamal thara mudiyumaa?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-29T04:07:43.713234"
     }
   ],
-  "last_updated": "2026-12-28T20:32:11.582541"
+  "last_updated": "2026-12-29T04:07:43.713236"
 }
