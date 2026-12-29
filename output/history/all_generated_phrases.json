@@ -10268,7 +10268,28 @@
       "transliteration": "Suvaasathai medhuvaakku, mulangaalgalai thalarthu.",
       "category": "Balance",
       "generated_at": "2026-12-29T10:25:25.013824"
+    },
+    {
+      "english": "Hope is steady, even when I’m tired.",
+      "tamil": "நான் சோர்ந்தாலும், நம்பிக்கை நிலையாக இருக்கும்.",
+      "transliteration": "Naan sorndaalum, nambikkai nilaikka irukkum",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:40:23.887666"
+    },
+    {
+      "english": "Even now, something good can happen.",
+      "tamil": "இப்பொழுதே நல்லது நடக்கலாம்.",
+      "transliteration": "Ippozhudhe nalladhu nadakkalaam",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:40:23.887678"
+    },
+    {
+      "english": "Let your heart rest, and hope.",
+      "tamil": "உங்கள் மனம் ஓய்வெடுக்கட்டும், நம்புங்கள்.",
+      "transliteration": "Ungal manam oivdhedukkattum, nambungal",
+      "category": "Hope",
+      "generated_at": "2026-12-29T17:40:23.887680"
     }
   ],
-  "last_updated": "2026-12-29T10:25:25.013826"
+  "last_updated": "2026-12-29T17:40:23.887682"
 }
