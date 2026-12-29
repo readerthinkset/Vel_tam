@@ -10247,7 +10247,28 @@
       "transliteration": "Idhai karam illaamal thara mudiyumaa?",
       "category": "Restaurant",
       "generated_at": "2026-12-29T04:07:43.713234"
+    },
+    {
+      "english": "Stand tall, keep your weight centered.",
+      "tamil": "நிமிர்ந்து நிற்க, எடையை நடுவில் வை.",
+      "transliteration": "Nimirndhu nirka, edaiyai naduvil vai.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T10:25:25.013809"
+    },
+    {
+      "english": "Shift your hips, breathe, then continue.",
+      "tamil": "இடுப்பை மாற்று, சுவாசி, பிறகு தொடரு.",
+      "transliteration": "Iduppai maathu, suvaasi, piragu thodaru.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T10:25:25.013822"
+    },
+    {
+      "english": "Slow your breathing, soften your knees.",
+      "tamil": "சுவாசத்தை மெதுவாக்கு, முழங்கால்களை தளர்த்து.",
+      "transliteration": "Suvaasathai medhuvaakku, mulangaalgalai thalarthu.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T10:25:25.013824"
     }
   ],
-  "last_updated": "2026-12-29T04:07:43.713236"
+  "last_updated": "2026-12-29T10:25:25.013826"
 }
