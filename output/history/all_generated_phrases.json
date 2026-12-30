@@ -10331,7 +10331,28 @@
       "transliteration": "Enakku innum siriya size vendum.",
       "category": "Shopping",
       "generated_at": "2026-12-30T10:17:32.586928"
+    },
+    {
+      "english": "What time do you wake up?",
+      "tamil": "நீங்கள் எத்தனை மணிக்கு எழுகிறீர்கள்?",
+      "transliteration": "Neengal eththanai manikku ezhugireergal?",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:26:11.569033"
+    },
+    {
+      "english": "I have five minutes, okay?",
+      "tamil": "எனக்கு இன்னும் ஐந்து நிமிடம் இருக்கிறது, சரியா?",
+      "transliteration": "Enakku innum ainthu nimidam irukkiradhu, sariya?",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:26:11.569050"
+    },
+    {
+      "english": "Is the train arriving soon?",
+      "tamil": "ரயில் சீக்கிரம் வருமா?",
+      "transliteration": "Rayil seekiram varumaa?",
+      "category": "Time",
+      "generated_at": "2026-12-30T17:26:11.569051"
     }
   ],
-  "last_updated": "2026-12-30T10:17:32.586930"
+  "last_updated": "2026-12-30T17:26:11.569053"
 }
