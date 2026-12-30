@@ -10310,7 +10310,28 @@
       "transliteration": "Naan thunindhu pesuven, en thamizhum varum.",
       "category": "Confidence",
       "generated_at": "2026-12-30T02:24:05.643558"
+    },
+    {
+      "english": "How much does this cost today?",
+      "tamil": "இதை இன்றைக்கு எவ்வளவு?",
+      "transliteration": "Idhai indraikku evvalavu?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T10:17:32.586910"
+    },
+    {
+      "english": "Do you have it in white?",
+      "tamil": "இதற்கு வெள்ளை நிறம் உள்ளதா?",
+      "transliteration": "Idharkku vellai niram ulladha?",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T10:17:32.586927"
+    },
+    {
+      "english": "I’m looking for a smaller size.",
+      "tamil": "எனக்கு இன்னும் சிறிய சைஸ் வேண்டும்.",
+      "transliteration": "Enakku innum siriya size vendum.",
+      "category": "Shopping",
+      "generated_at": "2026-12-30T10:17:32.586928"
     }
   ],
-  "last_updated": "2026-12-30T02:24:05.643560"
+  "last_updated": "2026-12-30T10:17:32.586930"
 }
