@@ -10373,7 +10373,28 @@
       "transliteration": "Naan moondru thanneer pottlgal eduthukolgiren.",
       "category": "Numbers",
       "generated_at": "2026-12-31T02:07:58.541088"
+    },
+    {
+      "english": "Stay patient, the pace will match.",
+      "tamil": "பொறுமையாக இரு, வேகம் சரியாகும்.",
+      "transliteration": "Porumaiyaaga iru, vegam sariyaagum.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:10:08.323635"
+    },
+    {
+      "english": "Wait, listen first, then speak.",
+      "tamil": "காத்திரு, முதலில் கேள், பிறகு பேசு.",
+      "transliteration": "Kaaththiru, muthalil kėl, piraku pesu.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:10:08.323647"
+    },
+    {
+      "english": "Calm down, things will fall in place.",
+      "tamil": "அமைதியாய் இரு, எல்லாம் சரியாகும்.",
+      "transliteration": "Amaithiyaai iru, ellaam sariyaagum.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T10:10:08.323648"
     }
   ],
-  "last_updated": "2026-12-31T02:07:58.541090"
+  "last_updated": "2026-12-31T10:10:08.323649"
 }
