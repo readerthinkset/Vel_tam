@@ -10352,7 +10352,28 @@
       "transliteration": "Rayil seekiram varumaa?",
       "category": "Time",
       "generated_at": "2026-12-30T17:26:11.569051"
+    },
+    {
+      "english": "I need one ticket, please.",
+      "tamil": "எனக்கு ஒரு டிக்கெட் வேண்டும், தயவு செய்து.",
+      "transliteration": "Enakku oru ticket vendum, thayavu seidhu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T02:07:58.541075"
+    },
+    {
+      "english": "Take two plates for me, please.",
+      "tamil": "எனக்காக இரண்டு தட்டுகள் எடுத்துக்கோ, தயவு செய்து.",
+      "transliteration": "Enakkaga rendu thattugal eduthuko, thayavu seidhu.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T02:07:58.541087"
+    },
+    {
+      "english": "I’ll take three bottles of water.",
+      "tamil": "நான் மூன்று தண்ணீர் பாட்டில்கள் எடுத்துக்கொள்கிறேன்.",
+      "transliteration": "Naan moondru thanneer pottlgal eduthukolgiren.",
+      "category": "Numbers",
+      "generated_at": "2026-12-31T02:07:58.541088"
     }
   ],
-  "last_updated": "2026-12-30T17:26:11.569053"
+  "last_updated": "2026-12-31T02:07:58.541090"
 }
