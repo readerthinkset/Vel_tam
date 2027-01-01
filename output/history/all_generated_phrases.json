@@ -10415,7 +10415,28 @@
       "transliteration": "Naan ingē utkaaralaamaa?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-31T17:40:31.335533"
+    },
+    {
+      "english": "Keep going, even if you’re tired.",
+      "tamil": "சோர்ந்தாலும் தொடருங்கள்.",
+      "transliteration": "Sornthaalum thodarungal.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T02:23:50.087501"
+    },
+    {
+      "english": "Hold steady, you can handle this.",
+      "tamil": "அமைதியாக இருங்கள், இதை நீங்கள் செய்ய முடியும்.",
+      "transliteration": "Amaithiyaaga irungal, idhai neenga seiyya mudiyum.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T02:23:50.087515"
+    },
+    {
+      "english": "Small wins count, keep moving.",
+      "tamil": "சிறிய வெற்றியும் முக்கியம், நகருங்கள்.",
+      "transliteration": "Siriya vettriyum mukkiyam, nagarungal.",
+      "category": "Perseverance",
+      "generated_at": "2027-01-01T02:23:50.087517"
     }
   ],
-  "last_updated": "2026-12-31T17:40:31.335535"
+  "last_updated": "2027-01-01T02:23:50.087519"
 }
