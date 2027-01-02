@@ -10478,7 +10478,28 @@
       "transliteration": "Vetri petraalum, thaalmaiyaaga irungal.",
       "category": "Wisdom",
       "generated_at": "2027-01-01T17:52:42.420384"
+    },
+    {
+      "english": "I want to understand everyday Tamil.",
+      "tamil": "தினசரி தமிழ் புரிய விரும்புகிறேன்.",
+      "transliteration": "Dinasari tamil puriya virumbugiren.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T02:24:40.043065"
+    },
+    {
+      "english": "I’ll speak up, even slowly.",
+      "tamil": "மெதுவாக இருந்தாலும் நான் பேசுவேன்.",
+      "transliteration": "Medhuvaaga irundhaalum naan pesuven.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T02:24:40.043077"
+    },
+    {
+      "english": "I listen for key words first.",
+      "tamil": "முக்கிய சொற்களை முதலில் கேட்கிறேன்.",
+      "transliteration": "Mukkiya sortkalai mudhalil ketkiren.",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T02:24:40.043079"
     }
   ],
-  "last_updated": "2027-01-01T17:52:42.420386"
+  "last_updated": "2027-01-02T02:24:40.043081"
 }
